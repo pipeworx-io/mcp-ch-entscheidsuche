@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-ch-entscheidsuche",
+  "version": "0.1.0",
+  "description": "Swiss court decisions (federal and cantonal) via entscheidsuche.ch.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-ch-entscheidsuche": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "ch-entscheidsuche"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-ch-entscheidsuche.git"
+  },
+  "mcpName": "io.github.pipeworx-io/ch-entscheidsuche",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "ch-entscheidsuche",
+    "gatewaySlug": "ch-entscheidsuche",
+    "sourceHash": "v1-00684448584a0a5089445fd14712eac6098a280a90ebe263f1f8ae1bd22c71f8",
+    "sourceCommit": "6d89755506029d5e3ce1d332787b26c7db18a843"
+  }
+}
